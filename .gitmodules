@@ -1,0 +1,3 @@
+[submodule "plugins/docs-guide"]
+	path = plugins/docs-guide
+	url = https://github.com/fivetaku/docs-guide.git

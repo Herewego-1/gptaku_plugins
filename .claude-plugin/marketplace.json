@@ -1,0 +1,17 @@
+{
+  "name": "gptaku-plugins",
+  "description": "GPTaku plugins for Claude Code - documentation guides and developer tools",
+  "owner": {
+    "name": "fivetaku",
+    "url": "https://github.com/fivetaku"
+  },
+  "plugins": [
+    {
+      "name": "docs-guide",
+      "description": "Fetch and explain official documentation for any library/framework using llms.txt pattern",
+      "source": "./plugins/docs-guide",
+      "category": "development",
+      "tags": ["documentation", "llms-txt", "official-docs", "guide"]
+    }
+  ]
+}
