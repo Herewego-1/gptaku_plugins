@@ -8,13 +8,35 @@ AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행
 
 ## Quick Start
 
-```bash
-# 마켓플레이스 등록
-/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+### 1. 마켓플레이스 등록 (처음 한 번만)
 
-# 원하는 플러그인 설치
-/plugin install docs-guide
 ```
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+```
+
+### 2. 원하는 플러그인 설치
+
+```
+/plugin install
+```
+
+설치 가능한 플러그인 목록이 나오면 원하는 걸 선택하세요.
+특정 플러그인을 바로 설치하려면 이름을 붙이면 됩니다:
+
+```
+/plugin install docs-guide
+/plugin install git-teacher
+```
+
+### 3. 업데이트
+
+플러그인이 업데이트되면 아래 명령어로 최신 버전을 받을 수 있습니다:
+
+```
+/plugin update
+```
+
+> 설치/업데이트 후에는 Claude Code를 **재시작**하세요.
 
 ## Available Plugins
 
