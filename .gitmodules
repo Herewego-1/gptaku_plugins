@@ -1,3 +1,6 @@
 [submodule "plugins/docs-guide"]
 	path = plugins/docs-guide
 	url = https://github.com/fivetaku/docs-guide.git
+[submodule "plugins/git-teacher"]
+	path = plugins/git-teacher
+	url = https://github.com/fivetaku/git-teacher.git

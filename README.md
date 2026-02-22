@@ -1,6 +1,10 @@
 # GPTaku Plugins
 
-Claude Code에 기술 스택 관련 질문을 하면 옛날 정보나 hallucination이 섞인 답변을 받을 때가 있습니다. 특히 빠르게 변하는 라이브러리일수록 심하죠. 이걸 해결하기 위해 **공식문서 기반으로 정확하게 답변할 수 있는 플러그인**들을 만들고 있습니다.
+AI Native가 되고 싶은 사람들을 위한 Claude Code 플러그인 모음집.
+
+AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행까지 AI를 자연스럽게 녹여내는 사람을 말합니다. 본인이 하는 일에 AI를 적용해 실질적인 성과를 만들려면, 결국 자기 자신이 먼저 AI Native해져야 합니다.
+
+하지만 그 과정은 쉽지 않습니다. 개발 경험이 없는 사람에게는 하나하나가 새로운 벽이고, AI와 협업하는 방법 자체를 배워가야 합니다. 이 플러그인들은 그 과정에서 겪는 구체적인 어려움을 하나씩 해소해주기 위해 만들어지고 있습니다.
 
 ## Quick Start
 
@@ -8,53 +12,29 @@ Claude Code에 기술 스택 관련 질문을 하면 옛날 정보나 hallucinat
 # 마켓플레이스 등록
 /plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
 
-# 플러그인 설치
-/plugin install <plugin-name>
+# 원하는 플러그인 설치
+/plugin install docs-guide
 ```
 
 ## Available Plugins
 
 | Plugin | Description |
 |--------|-------------|
-| [docs-guide](./plugins/docs-guide/) | 아무 라이브러리의 공식문서를 가져와서 정확하게 설명해주는 플러그인 (68개+ 라이브러리 지원) |
+| [docs-guide](https://github.com/fivetaku/docs-guide) | 공식문서 기반 정확한 답변 - 68개+ 라이브러리 지원, llms.txt 패턴 활용 |
+| [git-teacher](https://github.com/fivetaku/git-teacher) | 비개발자를 위한 Git/GitHub 온보딩 - 클라우드 비유로 5단계 완성 |
 
-## Plugin Details
+> 플러그인은 계속 추가됩니다. Watch 해두시면 새 플러그인 알림을 받을 수 있습니다.
 
-### docs-guide
+## Requirements
 
-**라이브러리 공식문서에 직접 접속해서 읽고, 그 내용을 기반으로 답변합니다.**
-
-AI의 기억이 아니라 원본 문서를 보기 때문에 정확하고, 항상 출처 URL도 함께 보여줍니다.
-
-**사용 예시:**
-- "React useEffect 공식문서 기반으로 설명해줘"
-- "Stripe webhook 설정하는 법 알려줘"
-- `/docs next.js caching`
-
-**지원 라이브러리:**
-
-| 분야 | 라이브러리 |
-|------|-----------|
-| 프론트엔드 | React, Next.js, Vue, Svelte, Angular, Astro, Nuxt |
-| 백엔드 | Django, Hono |
-| 데이터베이스 | Prisma, Supabase, Drizzle ORM, MongoDB, Redis |
-| 결제/인증 | Stripe, Clerk, Auth0 |
-| 클라우드 | Vercel, Docker, AWS, Cloudflare, Netlify |
-| AI/ML | LangChain, CrewAI, OpenAI, Mistral |
-| 빌드 도구 | Vite, Vitest, Bun, Deno, Turborepo |
-
-68개 이상의 라이브러리를 지원하고, 목록에 없어도 자동으로 찾아봅니다.
-
-**동작 방식:**
-1. 라이브러리의 공식 문서 사이트에 접속 (`llms.txt` 패턴 활용)
-2. 관련 페이지를 찾아 실제 문서 내용을 읽어옴
-3. 읽은 내용 기반으로 설명 + 코드 예제 + 출처 URL 표시
-
----
+- **[Claude Code](https://docs.anthropic.com/en/docs/claude-code)** 전용 플러그인입니다
+- Codex, Antigravity 등 다른 AI 코딩 도구는 지원하지 않습니다
+- **Windows**: WSL2 위에서 Claude Code를 실행해야 합니다 (`wsl --install`)
+- **macOS / Linux**: 바로 사용 가능
 
 ## Contributing
 
-플러그인 추가나 개선 제안은 [Issues](https://github.com/fivetaku/gptaku_plugins/issues)에 남겨주세요.
+새로운 플러그인 아이디어나 개선 제안은 [Issues](https://github.com/fivetaku/gptaku_plugins/issues)에 남겨주세요.
 
 ## License
 

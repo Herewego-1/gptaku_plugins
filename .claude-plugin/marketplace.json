@@ -12,6 +12,13 @@
       "source": "./plugins/docs-guide",
       "category": "development",
       "tags": ["documentation", "llms-txt", "official-docs", "guide"]
+    },
+    {
+      "name": "git-teacher",
+      "description": "Git/GitHub onboarding for non-developers using cloud folder analogy. 5-phase approach with Korean language support.",
+      "source": "./plugins/git-teacher",
+      "category": "education",
+      "tags": ["git", "github", "onboarding", "beginner", "korean", "education"]
     }
   ]
 }
