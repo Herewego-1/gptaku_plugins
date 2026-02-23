@@ -19,6 +19,13 @@
       "source": "./plugins/git-teacher",
       "category": "education",
       "tags": ["git", "github", "onboarding", "beginner", "korean", "education"]
+    },
+    {
+      "name": "vibe-sunsang",
+      "description": "AI mentor agent for vibe coders - analyzes Claude Code conversations and provides growth coaching with 4 workspace types (Builder/Explorer/Designer/Operator).",
+      "source": "./plugins/vibe-sunsang",
+      "category": "education",
+      "tags": ["mentor", "growth", "coaching", "retrospective", "vibe-coding", "korean", "education"]
     }
   ]
 }

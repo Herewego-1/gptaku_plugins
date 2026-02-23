@@ -4,3 +4,6 @@
 [submodule "plugins/git-teacher"]
 	path = plugins/git-teacher
 	url = https://github.com/fivetaku/git-teacher.git
+[submodule "plugins/vibe-sunsang"]
+	path = plugins/vibe-sunsang
+	url = https://github.com/fivetaku/vibe-sunsang.git

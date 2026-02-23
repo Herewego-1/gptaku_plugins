@@ -26,6 +26,7 @@ AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행
 ```
 /plugin install docs-guide
 /plugin install git-teacher
+/plugin install vibe-sunsang
 ```
 
 ### 3. 업데이트
@@ -44,6 +45,7 @@ AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행
 |--------|-------------|
 | [docs-guide](https://github.com/fivetaku/docs-guide) | 공식문서 기반 정확한 답변 - 68개+ 라이브러리 지원, llms.txt 패턴 활용 |
 | [git-teacher](https://github.com/fivetaku/git-teacher) | 비개발자를 위한 Git/GitHub 온보딩 - 클라우드 비유로 5단계 완성 |
+| [vibe-sunsang](./plugins/vibe-sunsang) | 바이브코더를 위한 AI 멘토 에이전트 - 대화 분석, 멘토링, 성장 리포트 |
 
 > 플러그인은 계속 추가됩니다. Watch 해두시면 새 플러그인 알림을 받을 수 있습니다.
 
