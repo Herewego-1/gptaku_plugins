@@ -7,3 +7,6 @@
 [submodule "plugins/vibe-sunsang"]
 	path = plugins/vibe-sunsang
 	url = https://github.com/fivetaku/vibe-sunsang.git
+[submodule "plugins/deep-research"]
+	path = plugins/deep-research
+	url = https://github.com/fivetaku/deep-research-kit.git

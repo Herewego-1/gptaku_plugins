@@ -26,6 +26,13 @@
       "source": "./plugins/vibe-sunsang",
       "category": "education",
       "tags": ["mentor", "growth", "coaching", "retrospective", "vibe-coding", "korean", "education"]
+    },
+    {
+      "name": "deep-research",
+      "description": "AI-powered deep research with multi-agent source verification, 7-phase pipeline, and structured report generation.",
+      "source": "./plugins/deep-research",
+      "category": "productivity",
+      "tags": ["research", "deep-research", "multi-agent", "citations", "source-verification", "academic"]
     }
   ]
 }
