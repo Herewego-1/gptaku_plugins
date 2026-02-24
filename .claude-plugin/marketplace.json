@@ -33,6 +33,13 @@
       "source": "./plugins/deep-research",
       "category": "productivity",
       "tags": ["research", "deep-research", "multi-agent", "citations", "source-verification", "academic"]
+    },
+    {
+      "name": "pumasi",
+      "description": "Parallel coding orchestration — Claude as PM, Codex CLI instances as parallel developers with 7-phase workflow.",
+      "source": "./plugins/pumasi",
+      "category": "development",
+      "tags": ["codex", "parallel", "orchestration", "multi-agent", "delegation", "pumasi"]
     }
   ]
 }

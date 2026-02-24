@@ -10,3 +10,6 @@
 [submodule "plugins/deep-research"]
 	path = plugins/deep-research
 	url = https://github.com/fivetaku/deep-research-kit.git
+[submodule "plugins/pumasi"]
+	path = plugins/pumasi
+	url = https://github.com/fivetaku/pumasi.git
