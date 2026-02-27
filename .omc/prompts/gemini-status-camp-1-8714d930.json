@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "jobId": "8714d930",
+  "slug": "camp-1",
+  "status": "completed",
+  "pid": 98087,
+  "promptFile": "/Users/chulrolee/gptaku_plugins/.omc/prompts/gemini-prompt-camp-1-8714d930.md",
+  "responseFile": "/Users/chulrolee/gptaku_plugins/.omc/prompts/gemini-response-camp-1-8714d930.md",
+  "model": "gemini-3-pro-preview",
+  "agentRole": "writer",
+  "spawnedAt": "2026-02-25T04:12:16.641Z",
+  "completedAt": "2026-02-25T04:13:46.035Z"
+}
