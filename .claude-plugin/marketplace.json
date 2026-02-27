@@ -40,6 +40,13 @@
       "source": "./plugins/pumasi",
       "category": "development",
       "tags": ["codex", "parallel", "orchestration", "multi-agent", "delegation", "pumasi"]
+    },
+    {
+      "name": "show-me-the-prd",
+      "description": "Interview-driven PRD generator for vibe coders — from one sentence to 4 design documents (PRD, data model, phases, project spec).",
+      "source": "./plugins/show-me-the-prd",
+      "category": "productivity",
+      "tags": ["prd", "product-requirements", "vibe-coding", "interview", "design-document", "planning"]
     }
   ]
 }
