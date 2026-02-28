@@ -93,6 +93,19 @@ setup                ← 너무 짧음, 충돌 위험
 
 이유: 여러 플러그인이 공존할 때 전역 네임스페이스 충돌을 방지하기 위함.
 
+**예외: 단일 스킬 플러그인** — 플러그인이 스킬 1개만 가지고 있고, 플러그인 이름 자체가 기능을 설명하는 경우 `{plugin}` 단독 사용을 허용한다.
+
+```
+# 단일 스킬 예외 (허용)
+pumasi              ← 플러그인=스킬, 기능이 1개
+kkirikkiri          ← 플러그인=스킬, 기능이 1개
+show-me-the-prd     ← 플러그인=스킬, 기능이 1개
+
+# 다중 스킬 플러그인 (반드시 {plugin}-{feature})
+git-teacher-setup   ← git-teacher 플러그인의 setup 스킬
+git-teacher-review  ← git-teacher 플러그인의 review 스킬
+```
+
 ### 에이전트 이름 규칙
 
 - 소문자 + 하이픈만 사용
