@@ -1,14 +1,19 @@
+---
+name: kkirikkiri
+description: 자연어 한마디로 AI 에이전트 팀을 자동 구성하고 실행하는 스킬. "/kkirikkiri", "팀 만들어줘", "리서치 팀", "끼리끼리", "팀 구성해줘" 같은 요청에 사용됩니다.
+---
+
 # 끼리끼리 Team Builder Skill
 
 > 자연어 한마디 → 인터뷰 → 환경 스캔 → 팀 구성 → 실행 → 리포트
 
-이 스킬은 사용자의 자연어 요청을 받아 목적에 맞는 AI 에이전트 팀을 구성하고 실행합니다.
+사용자의 자연어 요청을 받아 목적에 맞는 AI 에이전트 팀을 구성하고 실행한다.
 
 ---
 
 ## 사전 준비
 
-이 스킬이 호출되면 반드시 다음 레퍼런스 파일을 읽으세요:
+이 스킬이 호출되면 반드시 다음 레퍼런스 파일을 읽는다:
 - `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/presets.md` — 프리셋 정의
 - `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/interview-guide.md` — 인터뷰 방법론
 - `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/metaphor-guide.md` — 기술 용어 → 일상 표현 변환표
@@ -90,7 +95,7 @@ Step 8: 결과 수집 + 리포트
 
 ## Step 2: 환경 스캔
 
-인터뷰와 **병렬로** 환경을 스캔합니다. Bash 도구로 아래를 확인하세요.
+인터뷰와 **병렬로** 환경을 스캔한다. Bash 도구로 아래를 확인한다.
 
 ### Auto-memory 활용
 
@@ -135,7 +140,7 @@ ls .claude/agents/*.md 2>/dev/null
 
 ### 스캔 결과 저장 (내부 변수로 관리)
 
-스캔 결과를 다음 구조로 정리하세요 (파일 저장 불필요, 메모리에만):
+스캔 결과를 다음 구조로 정리한다 (파일 저장 불필요, 메모리에만):
 
 ```
 환경 정보:
@@ -186,7 +191,7 @@ Task({
 
 ### MCP 확인 방법
 
-현재 세션에서 사용 가능한 MCP 도구가 있는지 확인하세요:
+현재 세션에서 사용 가능한 MCP 도구가 있는지 확인한다:
 - `mcp__perplexity__` 로 시작하는 도구 → Perplexity MCP 있음
 - 기타 MCP 도구 → 해당 도구 활용 가능
 

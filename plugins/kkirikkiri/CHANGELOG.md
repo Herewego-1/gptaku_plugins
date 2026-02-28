@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.7.0] - 2026-02-28
+
+### Added
+- SKILL.md frontmatter 추가 (name, description + 트리거 키워드)
+- `.gitignore` 추가
+
+### Changed
+- SKILL.md 본문 2인칭(~하세요) → 명령형(~한다)으로 통일 (CCPS v2.0 준수)
+- README.md를 CCPS v2.0 템플릿에 맞게 재작성
+  - "이런 분을 위한 도구입니다", "구성요소", "요구사항" 섹션 추가
+  - 마켓플레이스 설치 명령어 추가
+- 별도 GitHub 레포로 분리 → gptaku_plugins에 서브모듈로 등록
+
 ## [0.6.0] - 2026-02-28
 
 ### Changed
