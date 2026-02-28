@@ -1,11 +1,25 @@
 # Changelog
 
+## [0.6.0] - 2026-02-28
+
+### Changed
+- 스킬 디렉토리 `skills/team-builder/` → `skills/kkirikkiri/`로 이름 통일
+- CLI 스크립트 리팩토링 — `run-cli.js` 단일 파일 → 3파일 구조로 분리
+  - `run-cli.sh` (진입점) → `run-cli-job.js` (오케스트레이터) → `run-cli-worker.js` (워커)
+  - 서브커맨드: start / status / wait / results / stop / clean / check
+- `commands/kkirikkiri.md`에 metaphor-guide.md 로드 추가, 7단계→8단계 수정
+- 외부 CLI 프롬프트 경로 `/tmp/` → `.kkirikkiri/prompts/`로 변경
+- README.md 파일 구조 트리 업데이트
+- gptaku_plugins README에 끼리끼리 추가
+
 ## [0.5.0] - 2026-02-28
 
 ### Added
 - 비유 가이드 레퍼런스 (`references/metaphor-guide.md`) — 기술 용어 → 일상 표현 변환표
   - 모델명, 시스템 용어, 비용/시간, 품질/검증 4개 카테고리
   - 사전 준비 레퍼런스로 스킬 호출 시 자동 로드
+- Auto-memory 환경 캐싱 (Step 2) — 이전 환경 스캔 결과 재활용으로 시작 속도 향상
+- Auto-memory 저장 유도 (Step 8) — 팀 구성/환경/결과를 자연어 요약 출력하여 다음 세션 활용
 
 ### Fixed
 - `run-cli.js` 보안 수정 — Gemini CLI 실행에서 `shell: true` 제거

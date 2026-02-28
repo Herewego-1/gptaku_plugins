@@ -30,6 +30,7 @@ AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행
 /plugin install deep-research
 /plugin install pumasi
 /plugin install show-me-the-prd
+/plugin install kkirikkiri
 ```
 
 ### 3. 업데이트
@@ -48,10 +49,11 @@ AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행
 |--------|-------------|
 | [docs-guide](https://github.com/fivetaku/docs-guide) | 공식문서 기반 정확한 답변 - 68개+ 라이브러리 지원, llms.txt 패턴 활용 |
 | [git-teacher](https://github.com/fivetaku/git-teacher) | 비개발자를 위한 Git/GitHub 온보딩 - 클라우드 비유로 5단계 완성 |
-| [vibe-sunsang](./plugins/vibe-sunsang) | 바이브코더를 위한 AI 멘토 에이전트 - 대화 분석, 멘토링, 성장 리포트 |
+| [vibe-sunsang](https://github.com/fivetaku/vibe-sunsang) | 바이브코더를 위한 AI 멘토 에이전트 - 대화 분석, 멘토링, 성장 리포트 |
 | [deep-research](https://github.com/fivetaku/deep-research-kit) | AI 딥리서치 - 멀티에이전트 소스 검증, 7단계 파이프라인, 구조화된 리포트 생성 |
 | [pumasi](https://github.com/fivetaku/pumasi) | 품앗이 - Claude가 PM, Codex CLI가 병렬 외주 개발자로 대규모 코딩 병렬 처리 |
 | [show-me-the-prd](https://github.com/fivetaku/show-me-the-prd) | 쇼미더피알디 - 인터뷰 기반 PRD 생성, 한 문장에서 4종 디자인 문서까지 |
+| [kkirikkiri](https://github.com/fivetaku/kkirikkiri) | 끼리끼리 - 자연어 한마디로 AI 에이전트 팀 자동 구성, 멀티 모델 지원 |
 
 > 플러그인은 계속 추가됩니다. Watch 해두시면 새 플러그인 알림을 받을 수 있습니다.
 

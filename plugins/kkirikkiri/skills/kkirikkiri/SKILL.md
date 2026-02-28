@@ -9,9 +9,9 @@
 ## 사전 준비
 
 이 스킬이 호출되면 반드시 다음 레퍼런스 파일을 읽으세요:
-- `${CLAUDE_PLUGIN_ROOT}/skills/team-builder/references/presets.md` — 프리셋 정의
-- `${CLAUDE_PLUGIN_ROOT}/skills/team-builder/references/interview-guide.md` — 인터뷰 방법론
-- `${CLAUDE_PLUGIN_ROOT}/skills/team-builder/references/metaphor-guide.md` — 기술 용어 → 일상 표현 변환표
+- `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/presets.md` — 프리셋 정의
+- `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/interview-guide.md` — 인터뷰 방법론
+- `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/metaphor-guide.md` — 기술 용어 → 일상 표현 변환표
 
 ---
 
@@ -91,6 +91,30 @@ Step 8: 결과 수집 + 리포트
 ## Step 2: 환경 스캔
 
 인터뷰와 **병렬로** 환경을 스캔합니다. Bash 도구로 아래를 확인하세요.
+
+### Auto-memory 활용
+
+Auto-memory를 2가지 용도로 활용한다:
+
+**1. 환경 캐싱 (시작 속도 향상):**
+- 이전 스캔 결과가 있으면 빠른 확인만 수행 (변경 없으면 "이전과 동일한 환경입니다" 한 줄로 진행)
+- 선호 프리셋/팀 구성 패턴이 기억에 있으면 인터뷰 시 "(기억 기반 추천)" 표시
+
+**2. 공유 컨텍스트 인덱스 (팀원 교체 대응):**
+팀원이 교체되면 새 팀원은 기존 맥락을 모른다. 팀장이 팀원 프롬프트에 공유 문서 인덱스를 포함하여 교체된 팀원이 즉시 따라잡을 수 있게 한다.
+
+팀장이 교체 팀원에게 전달할 컨텍스트 인덱스:
+```
+프로젝트 공유 메모리 (반드시 읽을 것):
+- {프로젝트루트}/.kkirikkiri/TEAM_PLAN.md — 전체 계획 + 역할 배분 (최우선)
+- {프로젝트루트}/.kkirikkiri/TEAM_PROGRESS.md — 현재 진행 상황
+- {프로젝트루트}/.kkirikkiri/TEAM_FINDINGS.md — 지금까지 발견한 것들
+- {프로젝트루트}/.kkirikkiri/DEAD_ENDS — 실패한 접근 (이 방법은 하지 마)
+```
+
+교체 팀원 온보딩 순서: DEAD_ENDS(하지 말 것) → TEAM_PLAN(할 것) → PROGRESS(현재 상황) → FINDINGS(참고)
+
+Step 8 완료 시, 이 인덱스 + 팀 구성/환경/결과를 자연어로 요약 출력하여 Auto-memory 저장을 유도한다.
 
 ### 스캔 항목
 
@@ -643,17 +667,22 @@ Task({
 Codex CLI로 [역할]을 수행합니다. 다음 절차를 따르세요:
 
 1. 프롬프트 파일 작성:
-   Write 도구로 /tmp/kkirikkiri-{task-id}.md에 분석 요청 작성
+   Write 도구로 .kkirikkiri/prompts/{task-id}.md에 분석 요청 작성
 
 2. CLI 실행:
    Bash(run_in_background=true):
-   "node ${CLAUDE_PLUGIN_ROOT}/scripts/run-cli.js --provider codex --prompt-file /tmp/kkirikkiri-{task-id}.md --output-file /tmp/kkirikkiri-{task-id}-result.md"
+   "bash ${CLAUDE_PLUGIN_ROOT}/scripts/run-cli.sh start --provider codex --prompt-file .kkirikkiri/prompts/{task-id}.md"
+   → 출력되는 JOB_DIR 경로를 저장
 
-3. 결과 확인:
-   Read로 /tmp/kkirikkiri-{task-id}-result.md 파일 읽기
+3. 완료 대기:
+   Bash: "bash ${CLAUDE_PLUGIN_ROOT}/scripts/run-cli.sh wait JOB_DIR"
 
-4. 결과를 TEAM_FINDINGS.md에 기록
-5. 결과를 팀의 다른 결과와 통합
+4. 결과 확인:
+   Bash: "bash ${CLAUDE_PLUGIN_ROOT}/scripts/run-cli.sh results JOB_DIR"
+
+5. 결과를 TEAM_FINDINGS.md에 기록
+6. 작업 디렉토리 정리:
+   Bash: "bash ${CLAUDE_PLUGIN_ROOT}/scripts/run-cli.sh clean JOB_DIR"
 ```
 
 ### 6-6. 태스크 배정
@@ -839,7 +868,7 @@ SendMessage({
 TeamDelete()
 ```
 
-### 8-2. 유저에게 결과 전달
+### 8-2. 유저에게 결과 전달 + Auto-memory 유도
 
 팀 종료 후 사용자에게 결과를 보여줍니다:
 
@@ -855,6 +884,30 @@ TeamDelete()
 
 상세 내용은 리포트 파일을 확인해주세요.
 ```
+
+**Auto-memory 저장 유도**: 결과 전달 후, 팀 운영 맥락을 자연어로 요약 출력한다. 단순 설정이 아닌 **무엇이 효과적이었고 왜**가 핵심이다.
+
+```
+끼리끼리 세션 요약:
+
+환경: Codex CLI ✓, Gemini CLI ✓, 패키지 매니저 bun
+
+팀 구성과 결과:
+- 프리셋: research, 4명 (팀장 + 리서처 2 + 검증자 1)
+- 효과적이었던 점: [예: 검증자가 리서처의 편향을 잡아냄]
+- 비효과적이었던 점: [예: 리서처 2명이 같은 소스를 중복 조사]
+- 다음에 개선할 점: [예: 리서처에게 소스 범위를 명시적으로 분할]
+
+공유 메모리 위치:
+- .kkirikkiri/TEAM_PLAN.md — 계획
+- .kkirikkiri/TEAM_FINDINGS.md — 결과
+- .kkirikkiri/DEAD_ENDS — 실패한 접근
+```
+
+이 요약이 Auto-memory에 저장되면, 다음 세션에서:
+- 환경 스캔 축소, 팀 구성 추천에 활용
+- 교체 팀원에게 공유 메모리 인덱스로 즉시 온보딩 가능
+- 이전에 실패한 전략을 반복하지 않음
 
 ### 8-3. 팀 저장 (선택)
 

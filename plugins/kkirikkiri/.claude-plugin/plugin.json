@@ -1,6 +1,6 @@
 {
   "name": "kkirikkiri",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Natural language team builder for Claude Code Agent Teams — create purpose-driven AI teams with a single sentence",
   "author": {
     "name": "fivetaku",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "keywords": [
     "agent-teams",
-    "team-builder",
+    "kkirikkiri",
     "multi-agent",
     "orchestration",
     "natural-language",

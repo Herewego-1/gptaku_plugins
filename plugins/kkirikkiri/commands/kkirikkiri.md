@@ -66,7 +66,7 @@ When no argument is provided, present the following interactive menu using `AskU
 ```
 
 After user selection:
-- **팀 만들기** → Ask for one-sentence request if not provided, then execute team-builder skill
+- **팀 만들기** → Ask for one-sentence request if not provided, then execute kkirikkiri skill
 - **프리셋 둘러보기** → Read presets.md and show 4 presets summary in plain Korean, then ask which one to use
 - **사용법 안내** → Explain in plain Korean:
   1. 하고 싶은 걸 한마디로 말하면 인터뷰가 시작됨
@@ -76,9 +76,10 @@ After user selection:
 
 ## Execute
 
-Read the skill and reference files, then follow the team-builder workflow:
+Read the skill and reference files, then follow the workflow:
 
-1. Read `${CLAUDE_PLUGIN_ROOT}/skills/team-builder/SKILL.md`
-2. Read `${CLAUDE_PLUGIN_ROOT}/skills/team-builder/references/presets.md`
-3. Read `${CLAUDE_PLUGIN_ROOT}/skills/team-builder/references/interview-guide.md`
-4. Follow SKILL.md's 7-step workflow with user's request: `$ARGUMENTS`
+1. Read `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/SKILL.md`
+2. Read `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/presets.md`
+3. Read `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/interview-guide.md`
+4. Read `${CLAUDE_PLUGIN_ROOT}/skills/kkirikkiri/references/metaphor-guide.md`
+5. Follow SKILL.md's 8-step workflow with user's request: `$ARGUMENTS`

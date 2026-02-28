@@ -55,7 +55,7 @@ else
   REQUIRED_OK=false
 fi
 
-# Node.js (run-cli.js 실행용)
+# Node.js (run-cli.sh 실행용)
 if command -v node &>/dev/null; then
   pass "Node.js 설치됨 ($(node --version 2>/dev/null))"
 else

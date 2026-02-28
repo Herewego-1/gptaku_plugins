@@ -180,11 +180,17 @@ kkirikkiri/
 ├── commands/
 │   └── kkirikkiri.md
 ├── skills/
-│   └── team-builder/
-│       └── SKILL.md          # 핵심 워크플로우 (7단계)
+│   └── kkirikkiri/
+│       ├── SKILL.md           # 핵심 워크플로우 (8단계)
+│       └── references/
+│           ├── presets.md
+│           ├── interview-guide.md
+│           └── metaphor-guide.md
 ├── scripts/
-│   ├── check-env.sh          # 환경 점검
-│   └── run-cli.js            # 외부 CLI 연동
+│   ├── check-env.sh           # 환경 점검
+│   ├── run-cli.sh             # 외부 CLI 연동 (진입점)
+│   ├── run-cli-job.js         # CLI 작업 오케스트레이터
+│   └── run-cli-worker.js      # CLI 워커
 ├── README.md
 ├── CHANGELOG.md
 └── VERSIONING.md
