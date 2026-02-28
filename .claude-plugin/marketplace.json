@@ -47,6 +47,13 @@
       "source": "./plugins/show-me-the-prd",
       "category": "productivity",
       "tags": ["prd", "product-requirements", "vibe-coding", "interview", "design-document", "planning"]
+    },
+    {
+      "name": "kkirikkiri",
+      "description": "Auto-compose AI agent teams from natural language — research, development, analysis, content teams with multi-model support and quality verification loops.",
+      "source": "./plugins/kkirikkiri",
+      "category": "productivity",
+      "tags": ["agent-teams", "multi-agent", "team-builder", "orchestration", "korean", "codex", "gemini"]
     }
   ]
 }
