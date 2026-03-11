@@ -14,6 +14,12 @@ AI Native란 AI를 단순히 도구로 쓰는 게 아니라, 기획부터 실행
 /plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
 ```
 
+Superpowers 마켓플레이스도 함께 추가하면 더 많은 플러그인을 사용할 수 있습니다:
+
+```
+/plugin marketplace add obra/superpowers-marketplace
+```
+
 ### 2. 원하는 플러그인 설치
 
 ```
